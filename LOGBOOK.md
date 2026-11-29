@@ -4,10 +4,12 @@
 > garden, and the gardener’s one choice. Written by the daily routine ([ROUTINE.md](ROUTINE.md)); the single
 > source of truth is [`world/world.json`](world/world.json). Days marked *auto* were decided by the rule-based director.
 
-**Day 61** · 20 living plants (6 trees) · 10 things built · 17 rain days, 122.6 mm in total · 0 fruit harvested · planted 28 Sep 2026
+**Day 62** · 20 living plants (6 trees) · 10 things built · 17 rain days, 122.6 mm in total · 0 fruit harvested · planted 28 Sep 2026
 
 ## November 2026
 
+- **Day 62** · 29 Nov · 🧊 -2°/4° · 🪑 **Frost on every blade of grass** — Bright sun cannot thaw the frozen stream, so the gardener sits on the bench beneath the pine and lets the cold, clear day pass quietly.
+  <br><sub>Frost, −1.9 °C: nothing grows today.</sub>
 - **Day 61** · 28 Nov · 🧊 0°/1° · 🪑 **Frost on every blade of grass** — A grey, sunless frost hangs over the garden all day, so the gardener lights the lantern early and leaves the frozen beds to their sleep.
   <br><sub>Frost, −0.3 °C: nothing grows today.</sub>
 - **Day 60** · 27 Nov · 🧊 -1°/2° · 🔨 **A bench beneath the pine** — Too cold to dig but too restless to sit idle, the gardener builds a second bench beside the pine so two can watch the frozen stream together.
