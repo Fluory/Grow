@@ -4,7 +4,12 @@
 > garden, and the gardener’s one choice. Written by the daily routine ([ROUTINE.md](ROUTINE.md)); the single
 > source of truth is [`world/world.json`](world/world.json). Days marked *auto* were decided by the rule-based director.
 
-**Day 63** · 20 living plants (6 trees) · 11 things built · 17 rain days, 122.6 mm in total · 0 fruit harvested · planted 28 Sep 2026
+**Day 64** · 20 living plants (6 trees) · 11 things built · 17 rain days, 122.7 mm in total · 0 fruit harvested · planted 28 Sep 2026
+
+## December 2026
+
+- **Day 64** · 1 Dec · ☁️ 2°/5° · 💧 **Watering the young pine** — The first grey day of winter comes without frost, so the gardener breaks the ice on the rain barrel and gives the young pine a careful drink.
+  <br><sub>Grey, 4.5 °C: a quiet day – nothing grew, nothing broke.</sub>
 
 ## November 2026
 
