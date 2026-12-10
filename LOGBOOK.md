@@ -4,10 +4,12 @@
 > garden, and the gardener’s one choice. Written by the daily routine ([ROUTINE.md](ROUTINE.md)); the single
 > source of truth is [`world/world.json`](world/world.json). Days marked *auto* were decided by the rule-based director.
 
-**Day 72** · 20 living plants (6 trees) · 12 things built · 17 rain days, 122.9 mm in total · 0 fruit harvested · planted 28 Sep 2026
+**Day 73** · 20 living plants (6 trees) · 13 things built · 17 rain days, 126.7 mm in total · 0 fruit harvested · planted 28 Sep 2026
 
 ## December 2026
 
+- **Day 73** · 10 Dec · 🌨️ 1.9 cm · ⛄ **A snowman beneath the pine** — The first snow of winter drifts in on a gusty grey wind, and the gardener rolls a small snowman beside the benches beneath the pine.
+  <br><sub>Snow, 1.9 cm: the garden lies under snow (depth 1 of 3).</sub>
 - **Day 72** · 9 Dec · 🧊 -3°/0° · 🪑 **Frost on every blade of grass** — A sunless frost keeps the stream locked beneath its ice, and the gardener sweeps a thin crust of rime from the bench under the lanterns.
   <br><sub>Frost, −3.4 °C: nothing grows today.</sub>
 - **Day 71** · 8 Dec · 🧊 -3°/-2° · 🔨 **A lantern beneath the pine** — On a sunless ice day that never climbs above freezing, the gardener sets a third lantern beneath the pine to brighten the long winter dusk.
