@@ -4,10 +4,12 @@
 > garden, and the gardener’s one choice. Written by the daily routine ([ROUTINE.md](ROUTINE.md)); the single
 > source of truth is [`world/world.json`](world/world.json). Days marked *auto* were decided by the rule-based director.
 
-**Day 73** · 20 living plants (6 trees) · 13 things built · 17 rain days, 126.7 mm in total · 0 fruit harvested · planted 28 Sep 2026
+**Day 74** · 20 living plants (6 trees) · 12 things built · 18 rain days, 140.4 mm in total · 0 fruit harvested · planted 28 Sep 2026
 
 ## December 2026
 
+- **Day 74** · 11 Dec · 🌧️ 13.7 mm · 🪑 **Listening to the rain** — A mild, gusty rain washes away the snow and the little snowman, and the gardener listens from the shed as the stream runs free and full again.
+  <br><sub>Rain, 13.7 mm: 1 plant grew two stages and the stream is brimming. The ice on the stream melted. The last snow melted. The snowman melted.</sub>
 - **Day 73** · 10 Dec · 🌨️ 1.9 cm · ⛄ **A snowman beneath the pine** — The first snow of winter drifts in on a gusty grey wind, and the gardener rolls a small snowman beside the benches beneath the pine.
   <br><sub>Snow, 1.9 cm: the garden lies under snow (depth 1 of 3).</sub>
 - **Day 72** · 9 Dec · 🧊 -3°/0° · 🪑 **Frost on every blade of grass** — A sunless frost keeps the stream locked beneath its ice, and the gardener sweeps a thin crust of rime from the bench under the lanterns.
