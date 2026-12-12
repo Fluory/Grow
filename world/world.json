@@ -13,7 +13,7 @@
     {"id":"p4","species":"apple","x":59,"row":2,"day":6,"stage":12,"bloom":0,"fruit":0,"status":"growing"},
     {"id":"p5","species":"tulip","x":30,"row":1,"day":9,"stage":1,"bloom":0,"fruit":0,"status":"growing"},
     {"id":"p6","species":"willow","x":37,"row":1,"day":11,"stage":12,"bloom":0,"fruit":0,"status":"growing"},
-    {"id":"p7","species":"pine","x":4,"row":0,"day":13,"stage":29,"bloom":0,"fruit":0,"status":"growing"},
+    {"id":"p7","species":"pine","x":4,"row":0,"day":13,"stage":30,"bloom":0,"fruit":0,"status":"growing"},
     {"id":"p8","species":"tulip","x":31,"row":1,"day":16,"stage":1,"bloom":0,"fruit":0,"status":"growing"},
     {"id":"p9","species":"willow","x":50,"row":2,"day":18,"stage":10,"bloom":0,"fruit":0,"status":"growing"},
     {"id":"p10","species":"apple","x":15,"row":1,"day":21,"stage":9,"bloom":0,"fruit":0,"status":"growing"},
@@ -117,6 +117,7 @@
     {"day":71,"date":"2026-12-08","action":"build","structure":"lantern","target":"s12","x":3,"row":0,"title":"A lantern beneath the pine","lore":"On a sunless ice day that never climbs above freezing, the gardener sets a third lantern beneath the pine to brighten the long winter dusk.","source":"claude","weather":{"date":"2026-12-07","condition":"frost","code":77,"tmax":-2.2,"tmin":-3.2,"rain":0,"snow":0,"sun":0,"wind":4,"gust":8.6}},
     {"day":72,"date":"2026-12-09","action":"rest","title":"Frost on every blade of grass","lore":"A sunless frost keeps the stream locked beneath its ice, and the gardener sweeps a thin crust of rime from the bench under the lanterns.","source":"claude","weather":{"date":"2026-12-08","condition":"frost","code":77,"tmax":0.1,"tmin":-3.4,"rain":0.2,"snow":0,"sun":0,"wind":6.6,"gust":16.2}},
     {"day":73,"date":"2026-12-10","action":"build","structure":"snowman","target":"s13","x":4,"row":1,"title":"A snowman beneath the pine","lore":"The first snow of winter drifts in on a gusty grey wind, and the gardener rolls a small snowman beside the benches beneath the pine.","source":"claude","weather":{"date":"2026-12-09","condition":"snow","code":77,"tmax":5.1,"tmin":-0.2,"rain":3.8,"snow":1.9,"sun":0,"wind":15.5,"gust":34.6}},
-    {"day":74,"date":"2026-12-11","action":"rest","title":"Listening to the rain","lore":"A mild, gusty rain washes away the snow and the little snowman, and the gardener listens from the shed as the stream runs free and full again.","source":"claude","weather":{"date":"2026-12-10","condition":"rain","code":80,"tmax":9.9,"tmin":5.1,"rain":13.7,"snow":0,"sun":0,"wind":21.4,"gust":48.6}}
+    {"day":74,"date":"2026-12-11","action":"rest","title":"Listening to the rain","lore":"A mild, gusty rain washes away the snow and the little snowman, and the gardener listens from the shed as the stream runs free and full again.","source":"claude","weather":{"date":"2026-12-10","condition":"rain","code":80,"tmax":9.9,"tmin":5.1,"rain":13.7,"snow":0,"sun":0,"wind":21.4,"gust":48.6}},
+    {"day":75,"date":"2026-12-12","action":"rest","title":"Listening to the rain","lore":"Light showers give way to long hours of mild sun, and the gardener sits on the bench beneath the pine while the brimming stream chatters past.","source":"claude","weather":{"date":"2026-12-11","condition":"rain","code":61,"tmax":9.2,"tmin":4.3,"rain":4.5,"snow":0,"sun":7,"wind":16.8,"gust":41.8}}
   ]
 }
