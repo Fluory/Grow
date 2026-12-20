@@ -13,7 +13,7 @@
     {"id":"p4","species":"apple","x":59,"row":2,"day":6,"stage":12,"bloom":0,"fruit":0,"status":"growing"},
     {"id":"p5","species":"tulip","x":30,"row":1,"day":9,"stage":1,"bloom":0,"fruit":0,"status":"growing"},
     {"id":"p6","species":"willow","x":37,"row":1,"day":11,"stage":12,"bloom":0,"fruit":0,"status":"growing"},
-    {"id":"p7","species":"pine","x":4,"row":0,"day":13,"stage":35,"bloom":0,"fruit":0,"status":"growing"},
+    {"id":"p7","species":"pine","x":4,"row":0,"day":13,"stage":36,"bloom":0,"fruit":0,"status":"growing"},
     {"id":"p8","species":"tulip","x":31,"row":1,"day":16,"stage":1,"bloom":0,"fruit":0,"status":"growing"},
     {"id":"p9","species":"willow","x":50,"row":2,"day":18,"stage":10,"bloom":0,"fruit":0,"status":"growing"},
     {"id":"p10","species":"apple","x":15,"row":1,"day":21,"stage":9,"bloom":0,"fruit":0,"status":"growing"},
@@ -125,6 +125,7 @@
     {"day":79,"date":"2026-12-16","action":"water","target":"p7","title":"Watering the young pine","lore":"An unusually mild grey afternoon feels almost like early spring, and the gardener waters the young pine while the stream hums along beside it.","source":"claude","weather":{"date":"2026-12-15","condition":"cloudy","code":61,"tmax":11.5,"tmin":4.2,"rain":0,"snow":0,"sun":0.7,"wind":10.2,"gust":23.8}},
     {"day":80,"date":"2026-12-17","action":"rest","title":"A quiet grey day","lore":"Morning fog lingers over the stream until a few hours of pale sun burn through, and the gardener simply walks the stepping stones and lets the garden be.","source":"claude","weather":{"date":"2026-12-16","condition":"cloudy","code":45,"tmax":9,"tmin":0.3,"rain":0,"snow":0,"sun":4.9,"wind":6.1,"gust":16.2}},
     {"day":81,"date":"2026-12-18","action":"rest","title":"Frost on every blade of grass","lore":"A thin skin of ice closes over the stream at dawn, then a bright, mild afternoon follows, and the gardener leans on the shed door to watch the light move.","source":"claude","weather":{"date":"2026-12-17","condition":"frost","code":56,"tmax":10.8,"tmin":-0.9,"rain":0,"snow":0,"sun":5.3,"wind":6.8,"gust":18.7}},
-    {"day":82,"date":"2026-12-19","action":"water","target":"p7","title":"Watering the young pine","lore":"The thin ice slips away under a still grey sky, and the gardener dips a can into the rain barrel for the patient young pine.","source":"claude","weather":{"date":"2026-12-18","condition":"cloudy","code":61,"tmax":7.5,"tmin":2.4,"rain":0,"snow":0,"sun":0.3,"wind":4.5,"gust":11.5}}
+    {"day":82,"date":"2026-12-19","action":"water","target":"p7","title":"Watering the young pine","lore":"The thin ice slips away under a still grey sky, and the gardener dips a can into the rain barrel for the patient young pine.","source":"claude","weather":{"date":"2026-12-18","condition":"cloudy","code":61,"tmax":7.5,"tmin":2.4,"rain":0,"snow":0,"sun":0.3,"wind":4.5,"gust":11.5}},
+    {"day":83,"date":"2026-12-20","action":"rest","title":"Listening to the rain","lore":"A steady winter rain blows in on gusty wind and fills the stream to its banks, so the gardener stays dry in the shed and lets the clouds tend the garden.","source":"claude","weather":{"date":"2026-12-19","condition":"rain","code":61,"tmax":9.9,"tmin":0.4,"rain":5.7,"snow":0,"sun":0,"wind":14.8,"gust":41.4}}
   ]
 }
