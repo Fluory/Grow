@@ -4,10 +4,12 @@
 > garden, and the gardener’s one choice. Written by the daily routine ([ROUTINE.md](ROUTINE.md)); the single
 > source of truth is [`world/world.json`](world/world.json). Days marked *auto* were decided by the rule-based director.
 
-**Day 92** · 20 living plants (6 trees) · 12 things built · 23 rain days, 161.8 mm in total · 0 fruit harvested · planted 28 Sep 2026
+**Day 93** · 20 living plants (6 trees) · 12 things built · 23 rain days, 161.8 mm in total · 0 fruit harvested · planted 28 Sep 2026
 
 ## December 2026
 
+- **Day 93** · 30 Dec · ☁️ 7°/9° · 💧 **Watering the young pine** — Gusty wind chases a few short breaks of sun across the garden, and the gardener waters the young pine once more before the old year ends.
+  <br><sub>Grey, 8.8 °C: a quiet day – nothing grew, nothing broke.</sub>
 - **Day 92** · 29 Dec · 🌧️ 2.1 mm · 🪑 **Listening to the rain** — A mild, gusty rain rattles the shed window as the year runs down, and the gardener watches the brimming stream and lets the weather do the work.
   <br><sub>Rain, 2.1 mm: 1 plant grew one stage and the stream is brimming.</sub>
 - **Day 91** · 28 Dec · ☁️ 5°/8° · 🪑 **A quiet grey day** — A breezy grey day with only a few drops of rain, and the gardener rests the watering can and walks the stepping stones to listen to the stream.
