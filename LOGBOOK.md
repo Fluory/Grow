@@ -4,7 +4,12 @@
 > garden, and the gardener’s one choice. Written by the daily routine ([ROUTINE.md](ROUTINE.md)); the single
 > source of truth is [`world/world.json`](world/world.json). Days marked *auto* were decided by the rule-based director.
 
-**Day 94** · 20 living plants (6 trees) · 12 things built · 23 rain days, 161.8 mm in total · 0 fruit harvested · planted 28 Sep 2026
+**Day 95** · 20 living plants (6 trees) · 12 things built · 24 rain days, 163.5 mm in total · 0 fruit harvested · planted 28 Sep 2026
+
+## January 2027
+
+- **Day 95** · 1 Jan · 🌧️ 1.7 mm · 🪑 **Listening to the rain** — The old year leaves on a gusty, rain-soaked wind, and the new one begins with the gardener resting by the shed as the full stream hurries past.
+  <br><sub>Rain, 1.7 mm: 1 plant grew one stage and the stream is brimming.</sub>
 
 ## December 2026
 
