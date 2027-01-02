@@ -13,7 +13,7 @@
     {"id":"p4","species":"apple","x":59,"row":2,"day":6,"stage":12,"bloom":0,"fruit":0,"status":"growing"},
     {"id":"p5","species":"tulip","x":30,"row":1,"day":9,"stage":1,"bloom":0,"fruit":0,"status":"growing"},
     {"id":"p6","species":"willow","x":37,"row":1,"day":11,"stage":12,"bloom":0,"fruit":0,"status":"growing"},
-    {"id":"p7","species":"pine","x":4,"row":0,"day":13,"stage":46,"bloom":0,"fruit":0,"status":"growing"},
+    {"id":"p7","species":"pine","x":4,"row":0,"day":13,"stage":46,"bloom":0,"fruit":0,"status":"fallen","fell":96},
     {"id":"p8","species":"tulip","x":31,"row":1,"day":16,"stage":1,"bloom":0,"fruit":0,"status":"growing"},
     {"id":"p9","species":"willow","x":50,"row":2,"day":18,"stage":10,"bloom":0,"fruit":0,"status":"growing"},
     {"id":"p10","species":"apple","x":15,"row":1,"day":21,"stage":9,"bloom":0,"fruit":0,"status":"growing"},
@@ -37,7 +37,6 @@
     {"id":"s6","type":"stone","x":46,"row":0,"day":46},
     {"id":"s7","type":"bench","x":2,"row":2,"day":52},
     {"id":"s8","type":"lantern","x":5,"row":0,"day":53},
-    {"id":"s9","type":"birdhouse","x":4,"row":0,"day":57,"on":"p7"},
     {"id":"s10","type":"bench","x":4,"row":2,"day":60},
     {"id":"s11","type":"lantern","x":6,"row":1,"day":63},
     {"id":"s12","type":"lantern","x":3,"row":0,"day":71}
@@ -138,6 +137,7 @@
     {"day":92,"date":"2026-12-29","action":"rest","title":"Listening to the rain","lore":"A mild, gusty rain rattles the shed window as the year runs down, and the gardener watches the brimming stream and lets the weather do the work.","source":"claude","weather":{"date":"2026-12-28","condition":"rain","code":61,"tmax":10.5,"tmin":5.5,"rain":2.1,"snow":0,"sun":0.5,"wind":18.6,"gust":42.8}},
     {"day":93,"date":"2026-12-30","action":"water","target":"p7","title":"Watering the young pine","lore":"Gusty wind chases a few short breaks of sun across the garden, and the gardener waters the young pine once more before the old year ends.","source":"claude","weather":{"date":"2026-12-29","condition":"cloudy","code":61,"tmax":8.8,"tmin":7,"rain":0,"snow":0,"sun":1.8,"wind":14.1,"gust":39.6}},
     {"day":94,"date":"2026-12-31","action":"water","target":"p7","title":"Watering the young pine","lore":"On the last grey day of the year the gardener gives the young pine one more full can, then pauses beneath the lanterns to look back on the season.","source":"claude","weather":{"date":"2026-12-30","condition":"cloudy","code":61,"tmax":8.3,"tmin":5.9,"rain":0,"snow":0,"sun":1.8,"wind":10.8,"gust":26.3}},
-    {"day":95,"date":"2027-01-01","action":"rest","title":"Listening to the rain","lore":"The old year leaves on a gusty, rain-soaked wind, and the new one begins with the gardener resting by the shed as the full stream hurries past.","source":"claude","weather":{"date":"2026-12-31","condition":"rain","code":61,"tmax":9.1,"tmin":4.9,"rain":1.7,"snow":0,"sun":0.9,"wind":18.4,"gust":45}}
+    {"day":95,"date":"2027-01-01","action":"rest","title":"Listening to the rain","lore":"The old year leaves on a gusty, rain-soaked wind, and the new one begins with the gardener resting by the shed as the full stream hurries past.","source":"claude","weather":{"date":"2026-12-31","condition":"rain","code":61,"tmax":9.1,"tmin":4.9,"rain":1.7,"snow":0,"sun":0.9,"wind":18.4,"gust":45}},
+    {"day":96,"date":"2027-01-02","action":"rest","title":"Sitting out the storm","lore":"A New Year storm roars through and lays the old pine down with its birdhouse, and the gardener sits quietly on the bench among the fallen needles.","source":"claude","weather":{"date":"2027-01-01","condition":"storm","code":80,"tmax":8.3,"tmin":4.7,"rain":7.3,"snow":0,"sun":1.1,"wind":31.4,"gust":71.3}}
   ]
 }
